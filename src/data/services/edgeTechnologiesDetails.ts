@@ -70,7 +70,7 @@ export const edgeTechnologiesDetails: EdgeTechnologiesDetail[] = [
         description: 'Stand out through innovative customer and employee experiences.',
       },
     ],
-    heroImage: '/assets/heroes/hero-edge-technologies.jpg',
+    heroImage: '/assets/heroes/hero-edge-technologies.jpg?v=20261205',
   },
   {
     slug: 'media-and-content-creation',
@@ -126,7 +126,7 @@ export const edgeTechnologiesDetails: EdgeTechnologiesDetail[] = [
         description: 'Leverage reusable assets and streamlined workflows.',
       },
     ],
-    heroImage: '/assets/heroes/hero-edge-technologies.jpg',
+    heroImage: '/assets/heroes/hero-edge-technologies.jpg?v=20261205',
   },
   {
     slug: 'gaming-and-simulation',
@@ -182,7 +182,7 @@ export const edgeTechnologiesDetails: EdgeTechnologiesDetail[] = [
         description: 'Track performance and progression through built-in analytics.',
       },
     ],
-    heroImage: '/assets/heroes/hero-edge-technologies.jpg',
+    heroImage: '/assets/heroes/hero-edge-technologies.jpg?v=20261205',
   },
   {
     slug: 'iot-embedded-systems',
@@ -238,6 +238,6 @@ export const edgeTechnologiesDetails: EdgeTechnologiesDetail[] = [
         description: 'Create new business models through connected products.',
       },
     ],
-    heroImage: '/assets/heroes/hero-edge-technologies.jpg',
+    heroImage: '/assets/heroes/hero-edge-technologies.jpg?v=20261205',
   },
 ];

@@ -35,7 +35,7 @@ const SLIDES = [
       'Design, deploy, and scale AI solutions that integrate seamlessly into existing operations, delivering measurable impact across every layer of the business.',
     cta: 'Explore Artificial Intelligence',
     href: '/services/artificial-intelligence',
-    image: '/assets/heroes/hero-artificial-intelligence.jpg',
+    image: '/assets/heroes/hero-artificial-intelligence.jpg?v=20261205',
     accent: '#FDCF09',
   },
   {
@@ -101,7 +101,7 @@ const SLIDES = [
       'Build extended-reality experiences, IoT ecosystems, and immersive simulations that connect physical and digital worlds to unlock new value.',
     cta: 'Explore Edge Technologies',
     href: '/services/edge-technologies',
-    image: '/assets/heroes/hero-edge-technologies.jpg',
+    image: '/assets/heroes/hero-edge-technologies.jpg?v=20261205',
     accent: '#FDCF09',
   },
 ] as const;

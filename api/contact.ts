@@ -158,7 +158,7 @@ export async function POST(request: Request) {
     if (!process.env.RESEND_API_KEY) {
       throw new Error('Missing RESEND_API_KEY');
     }
-
+     //change the black  to white 
     const safeFirstName = escapeHtml(firstName);
     const safeLastName = escapeHtml(lastName);
     const safeEmail = escapeHtml(email);

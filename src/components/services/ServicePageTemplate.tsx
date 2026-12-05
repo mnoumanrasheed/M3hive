@@ -42,7 +42,7 @@ const heroImageMap: Record<string, string> = {
     '/assets/heroes/hero-cloud-platforms.jpg',
 
   'Edge Technologies':
-    '/assets/heroes/hero-edge-technologies.jpg',
+    '/assets/heroes/hero-edge-technologies.jpg?v=20261205',
 };
 
 export const ServicePageTemplate: React.FC<

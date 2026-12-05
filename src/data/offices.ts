@@ -60,6 +60,6 @@ export const officeLocations: OfficeLocation[] = [
     address: '11 Langeberg Rd, Eversdal, 7550, Cape Town, South Africa',
     phone: null,
     email: null,
-    contactPerson: null,
+    contactPerson: 'Belinda Ferreira',
   },
 ];
